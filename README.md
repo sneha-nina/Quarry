@@ -1,11 +1,11 @@
-## Quarry
-# Personalized Knowledge Database AI Engine (PKDAE)
+# Quarry
+## Personalized Knowledge Database AI Engine (PKDAE)
 
 > A production-grade AI platform that transforms personal documents into an intelligent, searchable knowledge base using Retrieval-Augmented Generation (RAG), hybrid search, and cloud-native architecture.
 
 ---
 
-# Overview
+## Overview
 
 The Personalized Knowledge Database AI Engine (PKDAE) is an AI-powered platform that helps users organize, understand, and interact with their personal knowledge through natural language.
 
@@ -15,7 +15,7 @@ Instead of relying solely on a language model's pretrained knowledge, PKDAE retr
 
 ---
 
-# Key Features
+## Key Features
 
 * Multi-format document ingestion (PDF, DOCX, Markdown, TXT, Images)
 * AI-powered conversational assistant
@@ -30,7 +30,7 @@ Instead of relying solely on a language model's pretrained knowledge, PKDAE retr
 
 ---
 
-# High-Level Architecture
+## High-Level Architecture
 
 ```text
 React Frontend
@@ -53,7 +53,7 @@ Spring Boot (Modular Monolith)
 
 ---
 
-# Technology Stack
+## Technology Stack
 
 | Layer           | Technology                        |
 | --------------- | --------------------------------- |
@@ -73,7 +73,7 @@ For detailed information, refer to [`docs/TECH_STACK.md`](docs/TECH_STACK.md).
 
 ---
 
-# Project Structure
+## Project Structure
 
 ```text
 docs/
@@ -95,7 +95,7 @@ docker/
 
 ---
 
-# Documentation
+## Documentation
 
 Detailed project documentation is available in the `docs/` directory.
 
@@ -109,7 +109,7 @@ Detailed project documentation is available in the `docs/` directory.
 
 ---
 
-# Getting Started
+## Getting Started
 
 ```bash
 # Clone the repository
@@ -130,7 +130,7 @@ npm run dev
 
 ---
 
-# Roadmap
+## Roadmap
 
 The following modules are planned after the completion of Version 1:
 
@@ -143,6 +143,6 @@ The following modules are planned after the completion of Version 1:
 
 ---
 
-# License
+## License
 
 This project is licensed under the MIT License.
