@@ -1,0 +1,22 @@
+docs/
+│
+├── README.md                  # Project overview
+├── VISION.md                  # Vision & problem statement
+├── ARCHITECTURE.md            # HLD + architecture diagrams
+├── TECH_STACK.md              # Technology choices & trade-offs
+├── ROADMAP.md                 # Phases and future modules
+├── REQUIREMENTS.md            # Functional & non-functional requirements
+├── METRICS.md                 # Benchmarks and evaluation metrics
+├── SECURITY.md                # Security architecture
+├── RAG_PIPELINE.md            # AI architecture
+├── DECISIONS/
+│     ├── ADR-001-Modular-Monolith.md
+│     ├── ADR-002-Kafka.md
+│     ├── ADR-003-Qdrant.md
+│     └── ...
+│
+├── diagrams/
+│     ├── system-architecture.png
+│     ├── deployment.png
+│     ├── ingestion-pipeline.png
+│     └── rag-pipeline.png
